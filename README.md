@@ -1,65 +1,54 @@
 <h1 align="center">Hi 👋, I'm Ankit Dhakad</h1>
-<h3 align="center">A passionate MERN & FLUTTER developer from India</h3>
+<h3 align="center">MERN &amp; Flutter developer from India</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ankit4315&label=Profile%20views&color=0e75b6&style=flat" alt="ankit4315" />
+  <a href="https://www.linkedin.com/in/ankit-dhakad-173076241/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:ankit.dhakad0001@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://drive.google.com/file/d/1Ty3BGn-5JgXw_RBiZIPewAwvTnLl9xL2/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-View-2EA44F?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
+  <a href="https://twitter.com/ankit_dhak41512"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy" target="_blank" rel="noopener noreferrer">
-    <img src="https://github-profile-trophy.vercel.app/?username=ankit4315&row=1&column=3&margin-w=20&theme=algolia" alt="ankit4315" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=ankit4315&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
 ---
 
-- 🔭 I’m currently working on **a Flutter app**
-- 🌱 I’m currently learning **SQL**
+### 🚀 About me
+
+- 🔭 Currently building **a Flutter app**
+- 🌱 Currently learning **SQL**
 - 📫 Reach me at **ankit.dhakad0001@gmail.com**
-- 📄 Know about my experience: [Resume](https://drive.google.com/file/d/1Ty3BGn-5JgXw_RBiZIPewAwvTnLl9xL2/view?usp=sharing)
 
 ---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://twitter.com/ankit_dhak41512" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/twitter/follow/ankit_dhak41512?logo=twitter&style=for-the-badge" alt="Twitter" />
-  </a>
-  <a href="https://www.linkedin.com/in/ankit-dhakad-173076241/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-Ankit%20Dhakad-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
-  </a>
-</p>
+### 🛠️ Tech stack
+
+**📱 Mobile**
+
+<img src="https://skillicons.dev/icons?i=flutter,dart" alt="Flutter, Dart" />
+
+**🌐 Web (MERN)**
+
+<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,js,html,css" alt="MongoDB, Express, React, Node.js, JavaScript, HTML, CSS" />
+
+**💻 Languages and tools**
+
+<img src="https://skillicons.dev/icons?i=c,python,postman" alt="C, Python, Postman" />
+
+**📈 Data**
+
+<img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" /> <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn" />
 
 ---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40" height="40"/></a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40" height="40"/></a>
-  <a href="https://expressjs.com" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" width="40" height="40"/></a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40" height="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40"/></a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="40" height="40"/></a>
-  <a href="https://nodejs.org" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="40" height="40"/></a>
-  <a href="https://www.python.org" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40"/></a>
-  <a href="https://reactjs.org/" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40" height="40"/></a>
-  <a href="https://flutter.dev/" target="_blank" rel="noopener noreferrer"><img src="https://storage.googleapis.com/cms-storage-bucket/ec64036b4eacc9f3fd73.svg" width="40" height="40"/></a>
-  <a href="https://postman.com" target="_blank" rel="noopener noreferrer"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="40" height="40"/></a>
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" width="40" height="40"/></a>
-  <a href="https://seaborn.pydata.org/" target="_blank" rel="noopener noreferrer"><img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="40" height="40"/></a>
+### 📊 GitHub activity
+
+<p align="center">
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=ankit4315&show_icons=true&theme=github_dark" alt="GitHub stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ankit4315&layout=compact&theme=github_dark&hide=cmake,makefile,c%2B%2B" alt="Top languages" />
 </p>
 
----
-
-<h3 align="left">📊 GitHub Stats:</h3>
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankit4315&layout=compact&show_icons=true&theme=github_dark" alt="Top Languages" />
-</p>
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=ankit4315&show_icons=true&theme=github_dark" alt="GitHub Stats" />
-</p>
-
-<p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ankit4315&theme=github-dark-blue" alt="GitHub Streak" />
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=ankit4315&theme=github-dark-blue" alt="GitHub streak" />
 </p>
